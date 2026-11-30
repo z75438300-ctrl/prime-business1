@@ -1,176 +1,136 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Website</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prime Business | Grow Your Business</title>
 
-    <style>
-        body {
-            background-color: #f0f4f8;
-            font-family: Arial;
-            text-align: center;
-            padding: 50px;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
 
-        h1 {
-            color: blue;
-        }
+body {
+    background: #f5f7fb;
+    color: #222;
+}
 
-        p {
-            color: #333;
-            font-size: 20px;
-        }
+header {
+    background: #102542;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
 
-        button {
-            background: blue;
-            color: white;
-            padding: 12px 25px;
-            border: none;
-            border-radius: 8px;
-        }
-    </style>
-</head>
+header h2 {
+    color: #35c2ff;
+}
 
-<body>
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
 
-    <h1>Welcome to My Website!</h1>
+.hero {
+    background: linear-gradient(120deg, #102542, #176b9c);
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+}
 
-    <p>Hello! My name is Zain.</p>
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
 
-    <p>This is my first website.</p>
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
 
-    <button>Click Me</button>
+.btn {
+    display: inline-block;
+    background: #35c2ff;
+    color: #102542;
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
 
-</body>
-</html>
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prime Business</title>
+section h2 {
+    color: #102542;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #f5f7fb;
-            color: #222;
-        }
+.service {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 260px;
+    box-shadow: 0 4px 15px #00000012;
+}
 
-        header {
-            background: #101d36;
-            color: white;
-            padding: 22px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
+.service h3 {
+    color: #176b9c;
+    margin-bottom: 12px;
+}
 
-        header h2 {
-            color: #36c5f0;
-        }
+#about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 20px;
-        }
+.contact {
+    background: #e8f2fa;
+}
 
-        .hero {
-            text-align: center;
-            padding: 110px 20px;
-            background: linear-gradient(135deg, #102344, #176c9d);
-            color: white;
-        }
+footer {
+    background: #102542;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
 
-        .hero h1 {
-            font-size: 45px;
-            margin-bottom: 20px;
-        }
-
-        .hero p {
-            font-size: 18px;
-            margin-bottom: 30px;
-        }
-
-        .btn {
-            display: inline-block;
-            background: #36c5f0;
-            color: #102344;
-            padding: 14px 28px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        section {
-            padding: 65px 8%;
-            text-align: center;
-        }
-
-        .services {
-            display: flex;
-            gap: 20px;
-            justify-content: center;
-            flex-wrap: wrap;
-            margin-top: 35px;
-        }
-
-        .service {
-            background: white;
-            padding: 30px;
-            border-radius: 12px;
-            flex: 1;
-            min-width: 220px;
-            box-shadow: 0 4px 15px #00000010;
-        }
-
-        .service h3 {
-            color: #176c9d;
-            margin-bottom: 15px;
-        }
-
-        #about {
-            background: white;
-        }
-
-        footer {
-            background: #101d36;
-            color: white;
-            text-align: center;
-            padding: 25px;
-        }
-
-        @media(max-width: 600px) {
-            header {
-                flex-direction: column;
-                gap: 15px;
-            }
-
-            nav a {
-                margin: 5px;
-            }
-
-            .hero h1 {
-                font-size: 32px;
-            }
-        }
-    </style>
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+</style>
 </head>
 
 <body>
 
 <header>
     <h2>Prime Business</h2>
-
     <nav>
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -181,82 +141,51 @@
 
 <div class="hero" id="home">
     <h1>Grow Your Business With Us</h1>
-    <p>We help businesses build a strong digital future.</p>
-    <a href="#contact" class="btn">Get Started</a>
+    <p>Smart Solutions For Your Business Success</p>
+    <a href="#contact" class="btn">Contact Us</a>
 </div>
 
 <section id="about">
-    <h2>About Our Company</h2>
-    <p>We provide professional solutions to help your business grow.</p>
+    <h2>About Us</h2>
+    <p>
+        Welcome to Prime Business. We help businesses grow
+        with modern ideas, professional services and reliable
+        solutions. Our goal is your success.
+    </p>
 </section>
 
 <section id="services">
     <h2>Our Services</h2>
-
     <div class="services">
-
         <div class="service">
             <h3>Web Design</h3>
-            <p>Beautiful and modern website designs.</p>
+            <p>Modern and attractive website designs.</p>
         </div>
-
         <div class="service">
-            <h3>Business Growth</h3>
-            <p>Smart solutions for your business.</p>
+            <h3>Business Support</h3>
+            <p>Helpful solutions for your business growth.</p>
         </div>
-
         <div class="service">
-            <h3>Online Support</h3>
-            <p>Professional support for our clients.</p>
+            <h3>Online Services</h3>
+            <p>Professional online business solutions.</p>
         </div>
-
     </div>
 </section>
 
-<section id="contact">
-    <section id="contact">
+<section class="contact" id="contact">
     <h2>Contact Us</h2>
-    <p>Let's work together and grow your business.</p>
-
-    <form action="https://formsubmit.co/YOUR_EMAIL"
-          method="POST"
-          style="max-width:500px;margin:30px auto;">
-
-        <input type="text" name="name"
-               placeholder="Your Name" required
-               style="width:100%;padding:15px;margin:10px 0;">
-
-        <input type="email" name="email"
-               placeholder="Your Email" required
-               style="width:100%;padding:15px;margin:10px 0;">
-
-        <textarea name="message"
-                  placeholder="Your Message"
-                  required
-                  style="width:100%;padding:15px;margin:10px 0;height:120px;">
-        </textarea>
-
-        <button type="submit" class="btn">
-            Send Message
-        </button>
-
-    </form>
-</section>
-    <h2>Contact Us</h2>
-    <p>Let's work together and grow your business.</p>
+    <p>Get in touch with us for more information.</p>
     <br>
-    <a href="mailto:hello@example.com" class="btn">Email Us</a>
+    <a class="btn" href="mailto:YOUR_EMAIL">Send Email</a>
 </section>
 
 <footer>
     <p>© 2026 Prime Business. All Rights Reserved.</p>
 </footer>
-<a href="https://wa.me/923001234567"
-   style="position:fixed; bottom:25px; right:25px;
-   background:#25D366; color:white; padding:15px 20px;
-   border-radius:30px; text-decoration:none;
-   font-weight:bold;">
-   WhatsApp Us
-</a>
+
+<a class="whatsapp"
+href="https://wa.me/923001234567"
+target="_blank">WhatsApp</a>
+
 </body>
 </html>
